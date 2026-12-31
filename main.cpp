@@ -11,6 +11,8 @@ int main() {
     misty_maple::compute_covariance_value();
     misty_maple::trim_left_whitespace();
     misty_maple::longest_consecutive_ones();
+    misty_maple::encode_base32_text();
+    misty_maple::shift_right();
     cobalt_ripple();
     noble_prism();
     prime_grove();

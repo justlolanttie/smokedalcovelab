@@ -7,5 +7,7 @@ namespace misty_maple {
     void compute_covariance_value();
     void trim_left_whitespace();
     void longest_consecutive_ones();
+    void encode_base32_text();
+    void shift_right();
 
 }
