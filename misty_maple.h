@@ -1,0 +1,11 @@
+#include <string>
+#include <vector>
+
+namespace misty_maple {
+
+    void absolute_value_branchless();
+    void compute_covariance_value();
+    void trim_left_whitespace();
+    void longest_consecutive_ones();
+
+}
