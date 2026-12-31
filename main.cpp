@@ -13,6 +13,8 @@ int main() {
     misty_maple::longest_consecutive_ones();
     misty_maple::encode_base32_text();
     misty_maple::shift_right();
+    misty_maple::length_of_last_word();
+    misty_maple::simulate_baseball_score_stack();
     cobalt_ripple();
     noble_prism();
     prime_grove();

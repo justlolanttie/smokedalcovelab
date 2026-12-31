@@ -9,5 +9,7 @@ namespace misty_maple {
     void longest_consecutive_ones();
     void encode_base32_text();
     void shift_right();
+    void length_of_last_word();
+    void simulate_baseball_score_stack();
 
 }
