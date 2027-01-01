@@ -106,4 +106,36 @@ void simulate_baseball_score_stack() {
     (void)result;
 }
 
+void compute_legendre_symbol() {
+    long long a = 5, p = 11;
+    long long e = (p - 1) / 2;
+    long long power = 1, b = ((a % p) + p) % p;
+    while (e > 0) {
+        if (e & 1) power = power * b % p;
+        b = b * b % p;
+        e >>= 1;
+    }
+    int legendre = (power == 0) ? 0 : (power == 1 ? 1 : -1);
+    (void)legendre;
+}
+
+void dutch_flag_three_way() {
+    int colors[10] = {2, 0, 1, 2, 1, 0, 0, 2, 1, 0};
+    int low = 0, mid = 0, high = 9;
+    while (mid <= high) {
+        if (colors[mid] == 0) {
+            int t = colors[low]; colors[low] = colors[mid]; colors[mid] = t;
+            ++low; ++mid;
+        } else if (colors[mid] == 1) {
+            ++mid;
+        } else {
+            int t = colors[high]; colors[high] = colors[mid]; colors[mid] = t;
+            --high;
+        }
+    }
+    int zeros = low, twos = 9 - high;
+    (void)zeros;
+    (void)twos;
+}
+
 }

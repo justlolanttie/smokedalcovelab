@@ -15,6 +15,8 @@ int main() {
     misty_maple::shift_right();
     misty_maple::length_of_last_word();
     misty_maple::simulate_baseball_score_stack();
+    misty_maple::compute_legendre_symbol();
+    misty_maple::dutch_flag_three_way();
     cobalt_ripple();
     noble_prism();
     prime_grove();
