@@ -138,4 +138,33 @@ void dutch_flag_three_way() {
     (void)twos;
 }
 
+void count_utf16_code_units() {
+    unsigned int codepoints[4] = {0x41u, 0x7FFu, 0x10000u, 0x1F4A9u};
+    int units = 0;
+    int surrogate_pairs = 0;
+    for (unsigned int cp : codepoints) {
+        if (cp >= 0x10000u) {
+            units += 2;
+            ++surrogate_pairs;
+        } else {
+            units += 1;
+        }
+    }
+    int result = units * 10 + surrogate_pairs;
+    (void)result;
+}
+
+void test_axis_aligned_segment() {
+    int segments[4][4] = {{1, 1, 5, 1}, {2, 0, 2, 6}, {0, 0, 3, 3}, {4, 4, 4, 4}};
+    int horizontal = 0, vertical = 0;
+    for (int i = 0; i < 4; ++i) {
+        bool same_x = segments[i][0] == segments[i][2];
+        bool same_y = segments[i][1] == segments[i][3];
+        if (same_y && !same_x) ++horizontal;
+        if (same_x && !same_y) ++vertical;
+    }
+    int result = horizontal * 10 + vertical;
+    (void)result;
+}
+
 }
