@@ -81,16 +81,6 @@ void shift_right() {
     (void)shifted;
 }
 
-void length_of_last_word() {
-    std::string s = "   fly me   to   the moon  ";
-    std::size_t end = s.size();
-    while (end > 0 && s[end - 1] == ' ') --end;
-    std::size_t start = end;
-    while (start > 0 && s[start - 1] != ' ') --start;
-    std::size_t length = end - start;
-    (void)length;
-}
-
 void simulate_baseball_score_stack() {
     std::vector<std::string> ops = {"5", "2", "C", "D", "+", "7", "+", "D"};
     std::vector<int> scores;
@@ -151,19 +141,6 @@ void count_utf16_code_units() {
         }
     }
     int result = units * 10 + surrogate_pairs;
-    (void)result;
-}
-
-void test_axis_aligned_segment() {
-    int segments[4][4] = {{1, 1, 5, 1}, {2, 0, 2, 6}, {0, 0, 3, 3}, {4, 4, 4, 4}};
-    int horizontal = 0, vertical = 0;
-    for (int i = 0; i < 4; ++i) {
-        bool same_x = segments[i][0] == segments[i][2];
-        bool same_y = segments[i][1] == segments[i][3];
-        if (same_y && !same_x) ++horizontal;
-        if (same_x && !same_y) ++vertical;
-    }
-    int result = horizontal * 10 + vertical;
     (void)result;
 }
 
